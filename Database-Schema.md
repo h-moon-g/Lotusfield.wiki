@@ -1,1 +1,1 @@
-![Screenshot 2023-11-01 101743](https://github.com/h-moon-g/Lotusfield/assets/135916263/48937a14-31a6-4744-aff2-ef56f31482b6)
+![Screenshot 2023-11-01 231251](https://github.com/h-moon-g/Lotusfield/assets/135916263/020ca115-c688-4859-9d83-59f103b6d2ef)
